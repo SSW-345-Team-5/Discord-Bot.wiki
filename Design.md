@@ -100,7 +100,7 @@ The user wishes to rate a certain cryptocurrency to see if it's worth investing 
 
 #### Trigger 
 
-The user invokes the t.crate command and passes in a crypto symbol as its parameter.
+The user invokes the *t.crate* command and passes in a crypto symbol as its parameter.
 
 #### Preconditions
 
@@ -126,7 +126,7 @@ it to a message.
 - TrendEase sends the message and deletes the generated files
 server side. 
 
-#### Altermative Flows
+#### Alternative Flows
 
 The user can alternatively invoke the command using the alias *irpt*. 
 
@@ -141,9 +141,11 @@ notification and exits the function execution sequence.
 
 ## System Architecture
 
+#### High Level Architecture
 ![](https://github.com/SSW-345-Team-5/Discord-Bot/blob/master/docs/img/sys_arch1.png?raw=true)
 
-![](https://github.com/SSW-345-Team-5/Discord-Bot/blob/master/docs/img/sys_arch1.png?raw=true)
+#### Database Architecture
+![](https://github.com/SSW-345-Team-5/Discord-Bot/blob/master/docs/img/sys_arch2.png?raw=true)
 
 Discord will serve as a front end and interface between the user and the API and data
 analysis portion. Using Discord’s developer API tool suite, discord.js, the team is able to create a 
@@ -170,7 +172,7 @@ administrative console.
 
 The team is making use of the Alpha Vantage market API, a free tool that includes many
 of the popular market analyses. The team has added the most popular of these which are found
-within the previously mentioned command spreadsheet. The team is additionally making use of
+within the previously mentioned command [spreadsheet](https://docs.google.com/spreadsheets/d/1Oz0xnNdrJAZJ7ga5yfOlm6Z3cD6ErUcc-BQ_iAqfixg/edit#gid=0). The team is additionally making use of
 an API wrapper for Alpha Vantage, which converts the numerous HTTP methods into node
 functions that synchronize better with the overall project. The results of API queries are
 returned as JSON files.
