@@ -1,8 +1,4 @@
-# Discord Trading Bot
-
-
 ## Problem Statement
-
 Investing is commonly considered to be one of the most complicated stressful activities
 out there, reserved only for math PhDs and multibillion dollar firms with decades of experience.
 Afterall, the sheer size, speed and influence of the market makes it one of the most important
@@ -12,7 +8,6 @@ In doing this many lose out on profitable opportunities because they do not have
 proper tools to help them navigate this vast information. 
 
 ## Bot Description
-
 The TrendEase Discord Trading bot is a stock market analysis and lookup tool that works
 within the Discord instant messaging platform. When TrendEase is added to a Discord server, it
 runs passively in the background awaiting a message with the prefix of ‘t.’, which activates the
@@ -27,7 +22,6 @@ your real time investments in the face of market changes and events, and, most i
 interacts directly with you to provide with the customized support you need in today’s
 marketplace.
 
-
 By incorporating all of this functionality into Discord, users are given all of the tools they
 need in a convenient, mobile and pre-existing platform. Specialized software or subscription
 services are not required. By using TrendEase, beginner investors have an efficient and
@@ -36,34 +30,27 @@ no matter their skill level or preoccupation. Here at TrendEase, we pride oursel
 **ahead of the trend.**
 
 ## Use Cases
-
 ### Generate Stock Report
-
 | Created By | Date Created | Primary Actor | Secondary Actors | Priority | Frequency | Special Requirements |
 |------------|--------------|---------------|------------------|----------|-----------|----------------------|
 | Liam Brew  | 03/29/2020   | App User      | Market API       | HIGH     | HIGH      | None                 |
 
 #### Description
-
 The user wishes to generate a report on a certain stock that they
 have been interested in.
 
 #### Trigger 
-
 The user invokes the *t.sreport* command and passes in a stock ticker
 as a parameter.
 
 #### Preconditions
-
 - The user is logged into a Discord server that supports TrendEase.
 - The TrendEase and Alpha Vantage API servers are operational.
 
 #### Postconditions
-
 - TrendEase generates a report on the desired stock.
 
 #### Normal Flow
-
 - User invokes the t.sreport command and passes in the stock
 ticker as a parameter.
 - TrendEase detects the ‘t.’ prefix and identifies the command as
@@ -81,38 +68,30 @@ template with the generated stock data.
 deletes the generated files server side. 
 
 #### Alternative Flows
-
 The user can alternatively trigger the command using the alias *srpt*.
 
 #### Exceptions
-
 If the user passes in an invalid stock ticker, TrendEase issues a notification and exits the report generation sequence. 
 
 ### Cryptocurrency Rating
-
 | Created By | Date Created | Primary Actor | Secondary Actors | Priority | Frequency | Special Requirements |
 |------------|--------------|---------------|------------------|----------|-----------|----------------------|
 | Liam Brew  | 03/29/2020   | App User      | Market API       | HIGH     | HIGH      | None                 |
 
 #### Description
-
 The user wishes to rate a certain cryptocurrency to see if it's worth investing in.
 
 #### Trigger 
-
 The user invokes the *t.crate* command and passes in a crypto symbol as its parameter.
 
 #### Preconditions
-
 - The user is logged into a Discord server that supports TrendEase.
 - The TrendEase and Alpha Vantage API servers are operational.
 
 #### Postconditions
-
 - TrendEase rates the crypto currency and provides an analysis of the rating.
 
 #### Normal Flow
-
 - User invokes the t.crate command and passes in the crypto
 symbol as a parameter.
 - TrendEase detects the ‘t.’ prefix and identifies the command as
@@ -127,20 +106,16 @@ it to a message.
 server side. 
 
 #### Alternative Flows
-
 The user can alternatively invoke the command using the alias *irpt*. 
 
 #### Exceptions
-
 If the user passes in an invalid crypto symbol, TrendEase issues a
 notification and exits the function execution sequence.  
 
 ## Design Sketches
-
 ![](https://github.com/SSW-345-Team-5/Discord-Bot/blob/master/docs/img/design_sketch1.png?raw=true)
 
 ## System Architecture
-
 #### High Level Architecture
 ![](https://github.com/SSW-345-Team-5/Discord-Bot/blob/master/docs/img/sys_arch1.png?raw=true)
 
