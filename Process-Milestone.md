@@ -1,3 +1,9 @@
+## Notes and Documentation
+* [Design Working Session: Project Proposal (03.12.2020)](https://github.com/SSW-345-Team-5/Discord-Bot/wiki/Design-Working-Session:-Project-Proposal,-03.12.2020)
+* [Design Working Session: Development Start (03.14.2020)](https://github.com/SSW-345-Team-5/Discord-Bot/wiki/Design-Working-Session:-Development-Start-(03.14.2020))
+* [Design Working Session: Grader Demo (04.16.2020)](https://github.com/SSW-345-Team-5/Discord-Bot/wiki/Design-Working-Session:-Grader-Demo-(04.16.2020))
+* [Command List](https://drive.google.com/open?id=1Oz0xnNdrJAZJ7ga5yfOlm6Z3cD6ErUcc-BQ_iAqfixg)
+
 ## Practices
 The team made use of GitHub's issue reporting and milestone system to effectively divide the technical development of this project into [four distinct milestones](https://github.com/SSW-345-Team-5/Discord-Bot/milestones?state=closed). These milestones helped to create an itemized work breakdown structure and aided in project scheduling and estimation. These milestones were comprised entirely of issues located on the project's [kanban board](https://github.com/orgs/SSW-345-Team-5/projects/5), meaning that they were linked to real time status updates in development via pull requests and other closures.
 
@@ -8,6 +14,9 @@ The team followed a work breakdown structure that maximized the [contributions o
 The team thoroughly enjoyed this stage of the project and learned a lot in both technical and management skills. Regarding technical skills, the team gained a lot of experience with Node.js. Several commands required precise scheduling, such as awaiting a successful API call before graph generation, so asynchronous and synchronous programming skills were definitely brushed up on. Additionally, the team created an effective interface system for linking Python and JavaScript scripts, granting access to several powerful Python libraries such as Pandas and Docx Templater. 
 
 In terms of project management experience, the team learned how to use GitHub properly. While the team had prior experience with the tool, it for the most part never amounted to more than using it as a code storage location. This project allowed the team to gain experience with the more management-oriented tools the site has to offer, such as the kanban boards, issues, re-basing and wikis. After having using these features and gaining an understanding of them, the team can definitely appreciate their importance and the effect that they have on successful project planning and implementation, and will be sure to make use of them in the future.
+
+### Issues
+The team was primarily restrained by the limitations imposed on it by the free API. These limits consisted of a maximum of five API queries per minute and five hundred per day. Not only did this remove the practicality of some commands (such as preport, which currently only works if the portfolio consists of a single stock), it practically prohibits deployment and distribution to other servers. The team is currently investigating the feasibility of upgrading their API account. If this is not optimal, then a different API may replace the current one.
 
 ## TODO
 [One milestone](https://github.com/SSW-345-Team-5/Discord-Bot/milestone/6) remains to be implemented, which deals primarily with refactoring and enforcing standards (both technical and visual). Once this has been completed, the bot will be migrated to a dedicated AWS host for consistent up-time and availability.
