@@ -1,4 +1,6 @@
 # TrendEase Trading: Your Personal Market Assistant
 
 ## Milestones
+* [Design](https://github.com/SSW-345-Team-5/Discord-Bot/wiki/Design)
 * [Process](https://github.com/SSW-345-Team-5/Discord-Bot/wiki/Process)
+
