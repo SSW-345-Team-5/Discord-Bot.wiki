@@ -10,3 +10,7 @@ TrendEase Trading provides visualizations of stock analysis in an easy-to-read a
 TrendEase Trading offers users a unique way to keep track of their queried data and facilitate easy storage and sharing. The report command suite saves the results of data queries and graphing to a stylized text document, enabling users to save or share data in an easy and professional manner. Currently, stock data and indicator reports can be generated. Additionally, a user can utilize a macro command, preport, to generate a report for every stock in their portfolio at once. An example of the sreport command detailing data on Microsoft is shown below. 
 ![](https://github.com/SSW-345-Team-5/Discord-Bot/blob/master/docs/img/srpt.png)
 ![](https://github.com/SSW-345-Team-5/Discord-Bot/blob/master/docs/img/report.png)
+
+### Customization 
+TrendEase Trading grants users the ability to create and manage their own portfolio, allowing them to focus only on stocks that interest them. This portfolio is hosted in a Google Firestore Database, and is persistent across any number of sessions or devices. Users do not need to create an additional account or register a service, as Discord's native authentication system is used to ensure that each user has their own and can only modify their own portfolio. An example of a portfolio interaction is shown below.
+![](https://github.com/SSW-345-Team-5/Discord-Bot/blob/master/docs/img/portfolio.png)
